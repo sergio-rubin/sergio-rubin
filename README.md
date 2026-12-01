@@ -7,6 +7,6 @@
 
 </div>
 
-<p align="center"><code>~/links</code> &nbsp; <a href="https://github.com/sergio-rubin">GitHub</a></p>
+<p align="center"><code>~/links</code> &nbsp; <a href="https://github.com/sergio-rubin">GitHub</a> &nbsp; <a href="https://sergio.wacoding.org/">Portafolio</a></p>
 
 <p align="center"><sub>Sergio Emmanuel Rubín · Neofetch card generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
